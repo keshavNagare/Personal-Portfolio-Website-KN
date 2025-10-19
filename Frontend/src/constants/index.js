@@ -40,7 +40,7 @@ export const navLinks = [
     title: "Skills",
   },
   {
-    id: "work",
+    id: "works",
     title: "Work",
   },
   {
