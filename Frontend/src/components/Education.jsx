@@ -43,7 +43,7 @@ const Education = () => {
                 Academic Year: 2022 - 2026
               </p>
               <p className="leading-[24px]text-sm md:text-base text-gray-600 dark:text-gray-300">
-                Grade : 9.05 GPA
+                Grade : 8.71 CGPA
               </p>
               <p className="leading-[24px] text-[1.1rem] font-[600] md:text-[1.1rem] text-gray-600 dark:text-gray-300 pt-6 text-green-600">
                 <ul className="list-disc pl-5">
