@@ -13,7 +13,7 @@ import NODEJS from '../assets/node.png' ;
 import EXPRESSJS from '../assets/express.png' ; 
 import MONGODB from '../assets/mongo.png' ; 
 import CPP from '../assets/c++.png' ; 
-import GIT from '../assets/git.png' ; 
+import JAVA from '../assets/java.png' ; 
 import GITHUB from '../assets/github.png' ; 
 import POSTMAN from '../assets/postman.png' ; 
 import VSCODE from '../assets/vs.png' ; 
@@ -81,8 +81,8 @@ const Skills = () => {
             <p className="text-[11px] sm:text-[14px] md:text-[11px] lg:text-[16px] font-[600] py-[8px]">C++</p>
           </div>
           <div className="logo sm:p-[10px]">
-            <img className="p-[8px]" src={GIT} alt="GIT" />
-            <p className="text-[11px] sm:text-[14px] md:text-[11px] lg:text-[16px] font-[600] py-[8px]">GIT</p>
+            <img className="p-[8px]" src={JAVA} alt="JAVA" />
+            <p className="text-[11px] sm:text-[14px] md:text-[11px] lg:text-[16px] font-[600] py-[8px]">JAVA</p>
           </div>
           <div className="logo sm:p-[10px]">
             <img className="p-[8px]" src={GITHUB} alt="GITHUB" />
