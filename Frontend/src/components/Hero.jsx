@@ -37,7 +37,7 @@ const Hero = () => {
             <div className="resume mt-[28px]">
               <div className="flex flex-col gap-2 sm:flex-row">
                 <a
-                  href="/certificates/Keshav Nagare - Final Resume.pdf"
+                  href="/certificates/Keshav_Nagare _Freshers_Resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="border-[1px] rounded-[8px] p-[10px] xs:btnsize flex justify-center items-center transition-all duration-200"

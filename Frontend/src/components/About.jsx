@@ -4,7 +4,7 @@ import { styles } from "../style";
 import { slideIn } from "../utils/motion";
 import { motion } from "framer-motion";
 import { SectionWrapper } from "../hoc";
-import KMNImage from "../assets/keshav_about.jpeg";
+import KMNImage from "../assets/KeshavMukundNagare.png";
 
 const About = () => {
   return (
