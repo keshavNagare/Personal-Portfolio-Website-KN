@@ -47,7 +47,7 @@ const Education = () => {
               </p>
               <p className="leading-[24px] text-[1.1rem] font-[600] md:text-[1.1rem] text-gray-600 dark:text-gray-300 pt-6 text-green-600">
                 <ul className="list-disc pl-5">
-                  <li className="text-green-600">Pursuing</li>
+                  <li className="text-green-600">Completed</li>
                 </ul>
               </p>
             </div>
